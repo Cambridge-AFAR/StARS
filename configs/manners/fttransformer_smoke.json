@@ -1,0 +1,28 @@
+{
+  "data": {
+    "main_dir": "../MannersDBPlus_ProlificIDs",
+    "combined_glob": "MannersDB (Home) - * - Combined_extracted.csv",
+    "features_csv": "log_info_normalised.csv",
+    "explanations_csv": "explanations_and_ranks.csv"
+  },
+  "output_dir": "outputs/manners/fttransformer_smoke",
+  "model": {
+    "backbone_name": "fttransformer",
+    "seed": 42,
+    "use_explanations": false,
+    "ft_d_token": 64,
+    "ft_n_layers": 2,
+    "ft_n_heads": 4,
+    "ft_d_ff": 128,
+    "batch_size": 1024
+  },
+  "experiment": {
+    "used_fracs": [1.0],
+    "n_splits_outer": 2,
+    "inner_splits": 2,
+    "epoch_grid": [[1, 1]],
+    "compute_stage1_baseline": true,
+    "select_metric": "RMSE_macro"
+  }
+}
+

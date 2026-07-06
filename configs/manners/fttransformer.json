@@ -1,0 +1,45 @@
+{
+  "data": {
+    "main_dir": "../MannersDBPlus_ProlificIDs",
+    "combined_glob": "MannersDB (Home) - * - Combined_extracted.csv",
+    "features_csv": "log_info_normalised.csv",
+    "explanations_csv": "explanations_and_ranks.csv"
+  },
+  "output_dir": "outputs/manners/fttransformer",
+  "model": {
+    "backbone_name": "fttransformer",
+    "seed": 42,
+    "use_explanations": false,
+    "max_explv_cols": 128,
+    "k_user": 64,
+    "k_item": 64,
+    "cat_emb_dim": 16,
+    "ft_d_token": 128,
+    "ft_n_layers": 4,
+    "ft_n_heads": 8,
+    "ft_d_ff": 256,
+    "ft_attn_dropout": 0.1,
+    "ft_ffn_dropout": 0.1,
+    "ft_resid_dropout": 0.1,
+    "ft_feature_dropout": 0.05,
+    "ft_use_cls": true,
+    "ft_use_wide_skip": true,
+    "batch_size": 1024,
+    "lr": 0.001,
+    "weight_decay": 0.000001,
+    "grad_clip": 1.0,
+    "use_uncertainty": false,
+    "enc_as_residual": true,
+    "stage1_use_uncertainty": false,
+    "stage1_use_proj": true,
+    "freeze_encoder_warmup_epochs": 0
+  },
+  "experiment": {
+    "used_fracs": [1.0],
+    "n_splits_outer": 5,
+    "inner_splits": 2,
+    "epoch_grid": [[50, 100], [10, 100], [100, 100]],
+    "compute_stage1_baseline": true,
+    "select_metric": "RMSE_macro"
+  }
+}

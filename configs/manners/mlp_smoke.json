@@ -1,0 +1,25 @@
+{
+  "data": {
+    "main_dir": "../MannersDBPlus_ProlificIDs",
+    "combined_glob": "MannersDB (Home) - * - Combined_extracted.csv",
+    "features_csv": "log_info_normalised.csv",
+    "explanations_csv": "explanations_and_ranks.csv"
+  },
+  "output_dir": "outputs/manners/mlp_smoke",
+  "model": {
+    "backbone_name": "mlp",
+    "seed": 42,
+    "use_explanations": false,
+    "mlp_hidden": [128, 64],
+    "batch_size": 1024
+  },
+  "experiment": {
+    "used_fracs": [1.0],
+    "n_splits_outer": 2,
+    "inner_splits": 2,
+    "epoch_grid": [[1, 1]],
+    "compute_stage1_baseline": true,
+    "select_metric": "RMSE_macro"
+  }
+}
+

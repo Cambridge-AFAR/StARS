@@ -1,0 +1,36 @@
+{
+  "data": {
+    "raw_data_dir": "../SocNav1-master/raw_data"
+  },
+  "output_dir": "outputs/socnav/ggnn_smoke",
+  "cache_dir": "outputs/socnav/cache",
+  "model": {
+    "backbone": "ggnn",
+    "seed": 42,
+    "batch_size": 273,
+    "lr": 5e-05,
+    "weight_decay": 1e-05,
+    "dropout": 0.0,
+    "hidden": 64,
+    "ggnn_steps": 2,
+    "type_emb_dim": 8,
+    "enc_out_dim": 64,
+    "k_user": 64,
+    "k_item": 64
+  },
+  "experiment": {
+    "used_fracs": [
+      1.0
+    ],
+    "n_splits_outer": 2,
+    "inner_splits": 2,
+    "epoch_grid": [
+      [
+        1,
+        1
+      ]
+    ],
+    "select_metric": "RMSE_norm",
+    "compute_stage1_baseline": true
+  }
+}

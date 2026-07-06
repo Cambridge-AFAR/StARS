@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local datasets
+MannersDBPlus_ProlificIDs/
+SocNav1-master/
+data/
+
+# Generated experiment artifacts
+outputs/
+results/
+plots/
+checkpoints/
+*.pt
+*.pth
+*.pkl
+
+# Notebook/migration artifacts are intentionally not part of this repository.
+*.ipynb
+extracted/
